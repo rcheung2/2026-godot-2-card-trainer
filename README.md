@@ -17,6 +17,11 @@ There was also a csv file tracking card pairs that were recalled correctly in th
 
 This was an archived project from my Desktop folder, and images of various File Explorer windows were added for historical accuracy under archive-time-notes.
 
+Given GitHub file size constraints, I cannot upload the binaries, at least not through my current method of uploading my projects through the browser. You can either run the project directly through the Godot engine or use it to build the apps.
+
+You can get ready to build an app on Windows by downloading the required files from https://godotengine.org/download/windows/. These are the Godot Engine itself (not the .NET one) and the Export templates (which can be found in the "All downloads" section.
+-  Building an Android app needs extra installs, namely the JDK and Android SDK, which are covered in the instructions from https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html and need to be pointed to within Godot's project settings.
+
 # Card image credits
 
 Credit to Byron Knoll for creating the card images used in this project.
