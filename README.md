@@ -13,6 +13,10 @@ This version of the app shuffles a deck of cards as normal, which means that pai
 
 There was also a csv file tracking card pairs that were recalled correctly in the original Tkinter app. At the time of making the project, I did not know how to implement persistent data in Godot, which would be needed for something like this or even something relatively simple like a log of personal best memo times and recall scores, so this was not implemented.
 
+# Other Notes
+
+This was an archived project from my Desktop folder, and images of various File Explorer windows were added for historical accuracy under archive-time-notes.
+
 # Card image credits
 
 Credit to Byron Knoll for creating the card images used in this project.
