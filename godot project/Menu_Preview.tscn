@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c7no8nn26fkkb"]
+
+[ext_resource type="Script" uid="uid://dr2llvfndtx0n" path="res://scripts/menu_preview.gd" id="1_rk2re"]
+[ext_resource type="Texture2D" uid="uid://c20pr3mr6a34n" path="res://png/menus/memo.png" id="2_rk2re"]
+
+[node name="Control" type="Control" unique_id=1590340537]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rk2re")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=708898798]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_rk2re")
