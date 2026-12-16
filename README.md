@@ -19,3 +19,5 @@ Credit to Byron Knoll for creating the card images used in this project.
 
 The original post can be found here: https://byronknoll.blogspot.com/2011/03/vector-playing-cards.html
 - The Google Code project linked in the post can be found here: https://code.google.com/archive/p/vector-playing-cards/
+
+The icon was created in Inkscape and used parts of the original playing card svg files.
