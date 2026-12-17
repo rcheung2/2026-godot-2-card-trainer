@@ -5,7 +5,7 @@ Similar to my original python 2-card trainer but made in Godot. My original plan
 
 You will need Godot downloaded to either run it directly from the editor or build the app. Given GitHub file size constraints, I cannot upload the binaries, at least not through my current method of uploading my projects through the browser. You can either run the project directly through the Godot engine or use it to build the apps.
 
-You can get ready to build an app on Windows by downloading the required files from https://godotengine.org/download/windows/. These are the Godot Engine itself (not the .NET one) and the Export templates (which can be found in the "All downloads" section.
+You can get ready to build an app on Windows by downloading the required files from https://godotengine.org/download/windows/. These are Godot itself, which should have a prominent button on that webpage, and the Export templates, which can be found in the "All downloads" section.
 -  Building an Android app needs extra installs, namely the JDK and Android SDK, which are covered in the instructions from https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html and need to be pointed to within Godot's project settings.
 
 # Motivations for porting the 2-card trainer to Godot
