@@ -1,5 +1,7 @@
 # 2026-godot-2-card-trainer
-Similar to my original python 2-card trainer but made in Godot. My original plan was to quickly get an Android app ready and test its performance on an old tablet. As an experiment to see how AI coding works, I used Microsoft Copilot to research nodes, features, and functions within Godot to recreate some of the original 2-card trainer's functions.
+This was an archived project from my Desktop folder, which was done around May 2026. Images of various File Explorer windows were added for historical accuracy under archive-time-notes.
+
+It is similar to my original python 2-card trainer but made in Godot. My original plan was to quickly get an Android app ready and test its performance on an old tablet. As an experiment to see how AI coding works, I used Microsoft Copilot to research nodes, features, and functions within Godot to recreate some of the original 2-card trainer's functions.
 
 # Running/Building the App
 
@@ -19,10 +21,6 @@ In an early testing stage, I was able to follow Godot documentation to make an A
 This version of the app shuffles a deck of cards as normal, which means that pairs of cards containing the same card twice (such as Ace of Spades + Ace of Spades) will not appear. The original Tkinter app randomized card pairs to allow users of 2-card systems to practice using their selected associations for these pairs more effectively.
 
 There was also a csv file tracking card pairs that were recalled correctly in the original Tkinter app. At the time of making the project, I did not know how to implement persistent data in Godot, which would be needed for something like this or even something relatively simple like a log of personal best memo times and recall scores, so this was not implemented.
-
-# Other Notes
-
-This was an archived project from my Desktop folder, and images of various File Explorer windows were added for historical accuracy under archive-time-notes.
 
 # Card image credits
 
