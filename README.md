@@ -1,7 +1,14 @@
 # 2026-godot-2-card-trainer
 Similar to my original python 2-card trainer but made in Godot. My original plan was to quickly get an Android app ready and test its performance on an old tablet. As an experiment to see how AI coding works, I used Microsoft Copilot to research nodes, features, and functions within Godot to recreate some of the original 2-card trainer's functions.
 
-# Reasoning for selecting Godot
+# Running/Building the App
+
+You will need Godot downloaded to either run it directly from the editor or build the app. Given GitHub file size constraints, I cannot upload the binaries, at least not through my current method of uploading my projects through the browser. You can either run the project directly through the Godot engine or use it to build the apps.
+
+You can get ready to build an app on Windows by downloading the required files from https://godotengine.org/download/windows/. These are the Godot Engine itself (not the .NET one) and the Export templates (which can be found in the "All downloads" section.
+-  Building an Android app needs extra installs, namely the JDK and Android SDK, which are covered in the instructions from https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html and need to be pointed to within Godot's project settings.
+
+# Motivations for porting the 2-card trainer to Godot
 
 I originally wanted an Android app because my old Tkinter-based 2-card trainer could only run on a computer, and even if I managed to run it on Android through something like PyDroid, it would need a keyboard for the interface to work. It would be more convenient and portable to have it on an Android device, but since it was mainly for personal use I just wanted to quickly export it to an apk file for my personal devices.
 
@@ -16,11 +23,6 @@ There was also a csv file tracking card pairs that were recalled correctly in th
 # Other Notes
 
 This was an archived project from my Desktop folder, and images of various File Explorer windows were added for historical accuracy under archive-time-notes.
-
-Given GitHub file size constraints, I cannot upload the binaries, at least not through my current method of uploading my projects through the browser. You can either run the project directly through the Godot engine or use it to build the apps.
-
-You can get ready to build an app on Windows by downloading the required files from https://godotengine.org/download/windows/. These are the Godot Engine itself (not the .NET one) and the Export templates (which can be found in the "All downloads" section.
--  Building an Android app needs extra installs, namely the JDK and Android SDK, which are covered in the instructions from https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html and need to be pointed to within Godot's project settings.
 
 # Card image credits
 
