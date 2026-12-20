@@ -3,6 +3,12 @@ This was an archived project from my Desktop folder, which was done around May 2
 
 It is similar to my original python 2-card trainer but made in Godot. My original plan was to quickly get an Android app ready and test its performance on an old tablet. As an experiment to see how AI coding works, I used Microsoft Copilot to research nodes, features, and functions within Godot to recreate some of the original 2-card trainer's functions.
 
+# Versions of the App
+
+The main version, which is in 4k, can be found in the "godot project" folder, along with "godot project 1080p" which has the 1080p version which can be more convenient on smaller screens. The 1080p version also works for lower-spec devices, performing well enough to run on my old Lenovo TB-X606F tablet. A third version is included for even lower-spec devices, but has noticeably worse graphical quality.
+
+(note: currently uploading the 1080p and low-spec versions. they will be up soon, but will be uploaded in parts.)
+
 # Running/Building the App
 
 You will need Godot downloaded to either run it directly from the editor or build the app. Given GitHub file size constraints, I cannot upload the binaries, at least not through my current method of uploading my projects through the browser. You can either run the project directly through the Godot engine or use it to build the apps.
