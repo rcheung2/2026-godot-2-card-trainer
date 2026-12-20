@@ -5,7 +5,7 @@ It is similar to my original python 2-card trainer but made in Godot. My origina
 
 # Versions of the App
 
-The main version, which is in 4k, can be found in the "godot project" folder, along with "godot project 1080p" which has the 1080p version which can be more convenient on smaller screens. The 1080p version also works for lower-spec devices, performing well enough to run on my old Lenovo TB-X606F tablet. A third version is included for even lower-spec devices, but has noticeably worse graphical quality. (it was the original version made in June 2026)
+The main version, which is in 4k, can be found in the "godot project" folder, along with "godot project 1080p" which has the 1080p version which can be more convenient on smaller screens. The 1080p version also works for lower-spec devices, performing well enough to run on my old Lenovo TB-X606F tablet. A third version is included for even lower-spec devices, but has noticeably worse graphical quality. (it was the original version of the app)
 
 (note: currently uploading the 1080p and low-spec versions. they will be up soon, but will be uploaded in parts.)
 
