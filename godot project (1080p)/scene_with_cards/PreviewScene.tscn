@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://cf1mybmddcq5c"]
+
+[ext_resource type="Script" uid="uid://cwpb5ngkpn4k7" path="res://scripts/preview_scene.gd" id="1_3iita"]
+[ext_resource type="Texture2D" uid="uid://cku4l2w3yevgq" path="res://png/cards/4_of_clubs.png" id="2_7wk3l"]
+[ext_resource type="Texture2D" uid="uid://bhlmatlcyves3" path="res://png/Next.png" id="3_2mv18"]
+[ext_resource type="Texture2D" uid="uid://nhr5cg3jthul" path="res://png/cards/8_of_clubs.png" id="3_ronpu"]
+[ext_resource type="Texture2D" uid="uid://dics54n2jx0sg" path="res://png/cards/4_of_hearts.png" id="6_6k1h7"]
+[ext_resource type="Texture2D" uid="uid://c8m63n3qxl8fw" path="res://png/cards/3_of_spades.png" id="7_qowdp"]
+
+[node name="Control" type="Control" unique_id=554636038]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_3iita")
+
+[node name="LeftMiniContainer" type="Control" parent="." unique_id=701676615]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LeftMiniLeftCard" type="TextureRect" parent="LeftMiniContainer" unique_id=1180163529]
+layout_mode = 0
+offset_left = 114.0
+offset_top = 330.0
+offset_right = 1506.0
+offset_bottom = 2352.0
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_6k1h7")
+
+[node name="LeftMiniRightCard" type="TextureRect" parent="LeftMiniContainer" unique_id=176786775]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 331.0
+offset_right = 1592.0
+offset_bottom = 2353.0
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_qowdp")
+
+[node name="LeftMiniHitbox" type="Button" parent="LeftMiniContainer" unique_id=270428429]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 304.0
+offset_right = 1014.0
+offset_bottom = 1391.0
+scale = Vector2(0.5, 0.5)
+
+[node name="RightMiniContainer" type="Control" parent="." unique_id=807592928]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RightMiniLeftCard" type="TextureRect" parent="RightMiniContainer" unique_id=1057522181]
+layout_mode = 0
+offset_left = 1376.0
+offset_top = 357.0
+offset_right = 2768.0
+offset_bottom = 2379.0
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_qowdp")
+
+[node name="RightMiniRightCard" type="TextureRect" parent="RightMiniContainer" unique_id=2076020438]
+layout_mode = 0
+offset_left = 1462.0
+offset_top = 357.0
+offset_right = 2854.0
+offset_bottom = 2379.0
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_7wk3l")
+
+[node name="RightMiniHitbox" type="Button" parent="RightMiniContainer" unique_id=1078239024]
+layout_mode = 0
+offset_left = 1360.0
+offset_top = 344.0
+offset_right = 2284.0
+offset_bottom = 1399.0
+scale = Vector2(0.5, 0.5)
+
+[node name="ActualLeft" type="TextureRect" parent="." unique_id=436249583]
+layout_mode = 0
+offset_left = 656.0
+offset_top = 208.00002
+offset_right = 2048.0
+offset_bottom = 2230.0
+scale = Vector2(0.34, 0.34)
+texture = ExtResource("2_7wk3l")
+
+[node name="ActualRight" type="TextureRect" parent="." unique_id=916781737]
+layout_mode = 0
+offset_left = 779.0
+offset_top = 208.00002
+offset_right = 2171.0
+offset_bottom = 2230.0
+scale = Vector2(0.34, 0.34)
+texture = ExtResource("3_ronpu")
+
+[node name="Button" type="Button" parent="." unique_id=1325130499]
+layout_mode = 0
+offset_left = 1407.0
+offset_top = 148.0
+offset_right = 1710.0
+offset_bottom = 291.0
+icon = ExtResource("3_2mv18")
+
+[node name="TimeLabel" type="RichTextLabel" parent="." unique_id=1776978601]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 16.0
+offset_right = 1126.0
+offset_bottom = 198.0
+text = "font test"
