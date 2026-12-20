@@ -6,4 +6,4 @@ I went through the 4k version and took screenshots of most folders and subfolder
 Based on the timestamps seen, the project was started around May 23, 2026 and was last worked on around August 11, 2026.
 - There was some time delay between the original version (which used low-resolution images) and the 4k version, which I created when I noticed that the app's card images looked somewhat grainy because of how much I originally downscaled them all the way down to 250x363, compared to the 4k version's 1392x2022.
 - The 1080p version uses card images of size 464x674 for a good balance between image size and performance.
-
+- The low-spec version uses card images of sizes 250x363 to account for slower devices.
